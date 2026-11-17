@@ -69,11 +69,12 @@ deactivate
 ```bash
 source /opt/ros/<ros2-distro>/setup.bash
 cd /home/socrob/ros2_ws
-colcon build
+colcon build --symlink-install
 ```
 
-> Do not use `colcon build --symlink-install`.
 > Do not activate the Python virtual environment while building or compiling.
+>
+> `--symlink-install` is optional; it makes edits to the Python files take effect without rebuilding. `hsar/setup.py` overrides `develop` so that the node scripts keep the `#!/usr/bin/env python3` shebang and run with the activated virtual environment's Python.
 
 3. Launch nodes with the virtual environment activated:
 
