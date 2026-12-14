@@ -68,7 +68,7 @@ deactivate
 
 ```bash
 source /opt/ros/<ros2-distro>/setup.bash
-cd /home/socrob/ros2_ws
+cd ~/ros2_ws
 colcon build --symlink-install
 ```
 
@@ -80,7 +80,7 @@ colcon build --symlink-install
 
 ```bash
 source /opt/ros/<ros2-distro>/setup.bash
-source /home/socrob/ros2_ws/install/setup.bash
+source ~/ros2_ws/install/setup.bash
 source ~/venvs/my_hpc/bin/activate
 ros2 launch hsar_bringup mediapipe_pose_node.launch.py
 ```
