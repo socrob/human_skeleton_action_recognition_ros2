@@ -58,8 +58,8 @@ This repository is typically used inside a Python virtual environment to isolate
 1. Create and install dependencies in a virtual environment:
 
 ```bash
-python3 -m venv ~/hsar_venv
-source ~/hsar_venv/bin/activate
+python3 -m venv ~/venvs/my_hpc
+source ~/venvs/my_hpc/bin/activate
 pip install -r requirements.txt
 deactivate
 ```
@@ -81,7 +81,7 @@ colcon build --symlink-install
 ```bash
 source /opt/ros/<ros2-distro>/setup.bash
 source /home/socrob/ros2_ws/install/setup.bash
-source ~/hsar_venv/bin/activate
+source ~/venvs/my_hpc/bin/activate
 ros2 launch hsar_bringup mediapipe_pose_node.launch.py
 ```
 
